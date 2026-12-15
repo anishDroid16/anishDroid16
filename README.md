@@ -22,6 +22,18 @@ I've built Android apps for 11+ years across banking, media, logistics and strea
 - **CBC:** moved the codebase from **Java to 100% Kotlin**, built a Remote Config–driven UI framework, and raised the CBC Sports app rating from 2.5★ to 4.5★.
 - **Earlier:** an MVP for Letswork (Emaar, UAE), GPS battery optimization for logistics (−40% drain), and streaming apps for Airtel and Ooredoo.
 
+### 📱 Apps I've worked on
+
+| App | Company | Link |
+|---|---|---|
+| RBC Mobile | Royal Bank of Canada | [Google Play](https://play.google.com/store/apps/details?id=com.rbc.mobile.android) |
+| Avion Rewards | Royal Bank of Canada | [Google Play](https://play.google.com/store/apps/details?id=com.rbc.mobile.rjj0) |
+| CBC News | CBC / Radio-Canada | [Google Play](https://play.google.com/store/apps/details?id=ca.cbc.mobile.android.cbcnewsandroidwebview) |
+| Letswork | Emaar Group (UAE) | [Google Play](https://play.google.com/store/apps/details?id=io.letswork) |
+| Shipsy delivery apps | Shipsy | [shipsy.io](https://shipsy.io) |
+| MUrgency | MUrgency | [murgency.com](http://murgency.com) |
+| Music & video streaming | Airtel (via Mahindra Comviva) | [airtel.in](https://www.airtel.in) · [comviva.com](https://www.comviva.com) |
+
 ### 🚧 What I'm building now
 
 | Project | What it shows |
